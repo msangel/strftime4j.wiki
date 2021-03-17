@@ -33,4 +33,4 @@ The content of maven settings:
 ```
 
 The operation:
- mvn release:clean release:prepare release:perform
+ mvn release:clean release:prepare release:perform -P ossrh
