@@ -1,3 +1,5 @@
+https://central.sonatype.org/pages/apache-maven.html
+
 Some instructions:
 * https://habr.com/ru/post/536674/
 * https://dzone.com/articles/publish-your-artifacts-to-maven-central
