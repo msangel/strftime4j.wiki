@@ -36,3 +36,6 @@ pre-requirements:
 
 The operation:
  mvn release:clean release:prepare release:perform -P ossrh
+
+See status on ossrh:
+s01.oss.sonatype.org
