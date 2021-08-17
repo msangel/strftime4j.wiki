@@ -31,6 +31,8 @@ The content of maven settings:
   </profiles>
 </settings>
 ```
+pre-requirements:
+ the maven version should be snapshot
 
 The operation:
  mvn release:clean release:prepare release:perform -P ossrh
